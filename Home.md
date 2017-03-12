@@ -10,3 +10,4 @@ I wanted to have a clear overview of what estates are sold with respect to my cr
 * display everything (including photos) in terminal
 
 
+![Quick look on estates in terminal](https://github.com/mixaal/estates-search/raw/master/images/example.png)
